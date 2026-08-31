@@ -8,6 +8,8 @@ connectDB();
 
 const app=express();
 
+app.use(express.json()) ;
+
 const hospitals =require('./routes/hospitals');
 app.use('/api/v1/hospitals',hospitals);
 
